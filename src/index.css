@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  overflow-x: hidden;
+}
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px);
+  }
+
+  33% {
+    transform: translate(30px, -50px);
+  }
+
+  66% {
+    transform: translate(-20px, 20px);
+  }
+
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+@keyframes glowText {
+  0% {
+    text-shadow: 0 0 10px #06b6d4;
+  }
+
+  50% {
+    text-shadow:
+      0 0 20px #06b6d4,
+      0 0 40px #06b6d4,
+      0 0 60px #06b6d4;
+  }
+
+  100% {
+    text-shadow: 0 0 10px #06b6d4;
+  }
+}
+
+.hero-name {
+  animation: glowText 3s infinite;
+}
+.active-link {
+  color: #00e5ff !important;
+  text-shadow:
+    0 0 10px #00e5ff,
+    0 0 20px #00e5ff,
+    0 0 30px #00e5ff;
+}
+.stars-container {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #00e5ff;
+  border-radius: 50%;
+  animation: twinkle 3s infinite;
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: 0.2;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(2);
+  }
+
+  100% {
+    opacity: 0.2;
+    transform: scale(1);
+  }
+}
+section {
+  position: relative;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: rgba(0, 229, 255, 0.05);
+  filter: blur(120px);
+  border-radius: 50%;
+  top: 20%;
+  left: 10%;
+  pointer-events: none;
+}
