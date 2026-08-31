@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my skills, certifications, internships, and projects in:
 
-- Cybersecurity
+- Cybersecurity 
 - Networking
 - Power BI
 - Artificial Intelligence
